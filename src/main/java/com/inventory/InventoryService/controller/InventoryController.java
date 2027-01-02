@@ -9,8 +9,8 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/inventory/v1")
 public class InventoryController {
 
-    @GetMapping("/test")
-    public ResponseEntity<String> TestMethod(){
+    @GetMapping("/getInventoryDetails")
+    public ResponseEntity<String> getInventoryDetails(){
         return ResponseEntity.ok("System is working");
     }
 }

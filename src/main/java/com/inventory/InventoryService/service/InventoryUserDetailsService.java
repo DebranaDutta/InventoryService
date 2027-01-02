@@ -38,6 +38,7 @@ public class InventoryUserDetailsService implements UserDetailsService {
                 "password",
                 inventoryUser.getPasswordHash()
         );
+        System.out.println("Matches : " + matches);
         System.out.println("Password hash: " + passwordEncoder.encode("password"));
         return userDetails;
     }

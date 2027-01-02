@@ -9,5 +9,10 @@ spring:
     hibernate:
       ddl-auto: none
 
+jwt:
+  secret: ${JWT_SECRET_INVENTORY_SERVICE}
+  issuer: ${JWT_ISSUER_INVENTORY_SERVICE}
+  expiration-seconds: ${JWT_EXPIRATION_SECONDS_INVENTORY_SERVICE}
+
 server:
   port: 9090
